@@ -1,0 +1,18 @@
+Ritu Chawla
+Email: ritu.chawla@example.com | Phone: +91-9811100116
+
+Summary
+Blockchain developer with 3 years of experience across Solidity and Rust-based chain development.
+
+Skills
+Solidity, Rust, DeFi, Polygon, IPFS, Smart Contracts
+
+Experience
+Blockchain Engineer, CryptoBuild Technologies (2022 - Present)
+- Built DeFi yield-farming smart contracts deployed on Polygon
+- Implemented IPFS-based decentralized storage for an NFT platform
+Software Engineer Intern, ChainLabs (2021 - 2022)
+- Prototyped Rust-based Solana program modules
+
+Education
+M.Tech in Computer Science, BITS Pilani (2021)

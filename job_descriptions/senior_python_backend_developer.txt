@@ -1,0 +1,19 @@
+Senior Python Backend Developer
+
+We are hiring a Senior Python Backend Developer to design and scale the
+APIs powering our platform.
+
+Must-have requirements:
+- 5+ years of Python experience
+- Strong experience with Django or FastAPI
+- Experience with PostgreSQL and REST API design
+
+Responsibilities:
+- Design and build scalable backend services in Python
+- Own PostgreSQL schema design and query performance
+- Deploy and operate services on AWS using Docker
+- Collaborate with frontend and product teams on API contracts
+
+Nice to have:
+- Experience with Kubernetes and microservices architecture
+- Familiarity with Redis caching and Kafka event streaming

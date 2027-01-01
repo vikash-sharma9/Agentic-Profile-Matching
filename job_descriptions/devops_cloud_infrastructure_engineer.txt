@@ -1,0 +1,19 @@
+DevOps / Cloud Infrastructure Engineer
+
+We need a DevOps engineer to own our cloud infrastructure and deployment
+pipelines.
+
+Must-have requirements:
+- 4+ years of DevOps or cloud infrastructure experience
+- Strong experience with Kubernetes and Terraform
+- Experience with at least one major cloud provider (AWS, Azure, or GCP)
+
+Responsibilities:
+- Manage infrastructure as code with Terraform
+- Operate and scale Kubernetes clusters
+- Build and maintain CI/CD pipelines
+- Improve system reliability and observability
+
+Nice to have:
+- Experience with Prometheus/Grafana monitoring
+- Scripting experience in Python or Go

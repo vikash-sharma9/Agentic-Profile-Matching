@@ -1,0 +1,19 @@
+Rahul Verma
+Email: rahul.verma@example.com | Phone: +91-9811100101
+
+Summary
+Backend engineer with 6 years of experience designing and scaling Python APIs for high-traffic products.
+
+Skills
+Python, Django, FastAPI, PostgreSQL, Docker, AWS, Redis, REST APIs
+
+Experience
+Senior Backend Engineer, TechNova Solutions (2021 - Present)
+- Led migration of a monolithic Django app to FastAPI microservices, cutting p95 latency by 40%
+- Designed PostgreSQL schema and Redis caching layer serving 2M+ daily API requests
+Backend Engineer, Orbit Software (2018 - 2021)
+- Built REST APIs with Django REST Framework for an e-commerce platform
+- Set up Docker-based CI/CD pipeline on AWS ECS
+
+Education
+B.Tech in Computer Science, Delhi Technological University (2018)

@@ -1,0 +1,18 @@
+Harish Nambiar
+Email: harish.nambiar@example.com | Phone: +91-9811100131
+
+Summary
+SRE with 6 years of experience running production Kubernetes platforms and leading incident response.
+
+Skills
+Kubernetes, Prometheus, Go, Python, Incident Management
+
+Experience
+SRE, UptimeWorks (2021 - Present)
+- Ran on-call rotations for a Kubernetes platform serving 99.95% uptime SLA
+- Built Prometheus alerting rules and Go automation for auto-remediation
+DevOps Engineer, ServerLine (2019 - 2021)
+- Automated infrastructure provisioning with Python and Ansible
+
+Education
+B.Tech in Computer Science, COEP Pune (2019)

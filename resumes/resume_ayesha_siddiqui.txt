@@ -1,0 +1,18 @@
+Ayesha Siddiqui
+Email: ayesha.siddiqui@example.com | Phone: +91-9811100128
+
+Summary
+Go developer with 3 years of experience building REST APIs and caching layers.
+
+Skills
+Go, REST APIs, Redis, Docker, PostgreSQL
+
+Experience
+Go Developer, VelocityStack Inc (2022 - Present)
+- Built Go REST APIs with Redis caching for a real-time pricing engine
+- Containerized services with Docker for staging and production environments
+Junior Developer, SwiftCode Labs (2021 - 2022)
+- Maintained internal Go tooling for deployment automation
+
+Education
+B.Tech in Information Technology, NIT Warangal (2021)

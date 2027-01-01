@@ -1,0 +1,18 @@
+Frontend React Developer
+
+We are hiring a Frontend Developer to build fast, accessible user
+interfaces with React.
+
+Must-have requirements:
+- 3+ years of React experience
+- Strong TypeScript skills
+- Experience with modern frontend tooling and responsive design
+
+Responsibilities:
+- Build and maintain React + TypeScript applications
+- Collaborate closely with designers to implement pixel-accurate UI
+- Improve frontend performance and accessibility
+
+Nice to have:
+- Experience with Next.js
+- Familiarity with design systems

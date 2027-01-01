@@ -1,0 +1,18 @@
+Manish Agarwal
+Email: manish.agarwal@example.com | Phone: +91-9811100119
+
+Summary
+QA automation engineer with 6 years of experience building Python-based test frameworks.
+
+Skills
+Selenium, Python, Pytest, CI/CD, API Testing, Test Automation
+
+Experience
+QA Automation Lead, QualityFirst Systems (2021 - Present)
+- Built a Selenium + Pytest framework covering 400+ regression test cases
+- Integrated automated API testing into the CI/CD pipeline, catching bugs pre-release
+QA Engineer, TestNest (2018 - 2021)
+- Wrote manual and automated test plans for a fintech web app
+
+Education
+B.Tech in Information Technology, Rajasthan Technical University (2018)

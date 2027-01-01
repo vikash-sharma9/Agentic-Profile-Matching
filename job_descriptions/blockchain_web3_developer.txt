@@ -1,0 +1,18 @@
+Blockchain / Web3 Developer
+
+We are looking for a Blockchain Developer to build and audit smart
+contracts for our DeFi products.
+
+Must-have requirements:
+- 2+ years of Solidity experience
+- Experience with Ethereum or EVM-compatible chains
+- Experience writing and testing smart contracts
+
+Responsibilities:
+- Design, implement, and audit Solidity smart contracts
+- Write test suites using Hardhat or Foundry
+- Integrate smart contracts with Web3.js frontends
+
+Nice to have:
+- Experience with Layer-2 networks (Polygon, Arbitrum)
+- Rust experience for non-EVM chains

@@ -1,0 +1,18 @@
+Machine Learning Engineer
+
+We are looking for a Machine Learning Engineer to build and deploy
+predictive models into production.
+
+Must-have requirements:
+- 3+ years of Python and machine learning experience
+- Hands-on experience with TensorFlow or PyTorch
+- Experience deploying models to a cloud platform (AWS, GCP, or Azure)
+
+Responsibilities:
+- Train, evaluate, and deploy machine learning models
+- Build MLOps pipelines for experiment tracking and model monitoring
+- Partner with data scientists to productionize research prototypes
+
+Nice to have:
+- Experience with MLflow or similar experiment tracking tools
+- Background in NLP or computer vision

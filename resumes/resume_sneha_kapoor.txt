@@ -1,0 +1,18 @@
+Sneha Kapoor
+Email: sneha.kapoor@example.com | Phone: +91-9811100104
+
+Summary
+Data scientist with 5 years of experience building predictive models and analytics dashboards.
+
+Skills
+Python, Pandas, Scikit-learn, TensorFlow, SQL, Tableau, Statistics
+
+Experience
+Data Scientist, DataWise Analytics (2021 - Present)
+- Built churn prediction models with scikit-learn improving retention campaign ROI by 25%
+- Created Tableau dashboards used by leadership for weekly business reviews
+Data Analyst, MarketPulse (2019 - 2021)
+- Ran SQL-based cohort analyses and A/B test evaluations
+
+Education
+M.Sc. in Statistics, University of Hyderabad (2019)

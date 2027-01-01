@@ -1,0 +1,18 @@
+Karthik Subramanian
+Email: karthik.s@example.com | Phone: +91-9811100107
+
+Summary
+DevOps engineer with 6 years of experience automating cloud infrastructure and deployment pipelines.
+
+Skills
+AWS, Terraform, Kubernetes, Jenkins, Docker, Ansible, CI/CD
+
+Experience
+DevOps Engineer, CloudOps Systems (2021 - Present)
+- Managed multi-region AWS infrastructure via Terraform for a 40-service platform
+- Built Jenkins CI/CD pipelines cutting deployment time from hours to minutes
+Systems Engineer, InfraCore (2018 - 2021)
+- Automated server provisioning with Ansible across 200+ VMs
+
+Education
+B.Tech in Information Technology, Anna University (2018)

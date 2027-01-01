@@ -1,0 +1,18 @@
+Java Backend Developer
+
+We are hiring a Java Backend Developer to build reliable, high-throughput
+enterprise services.
+
+Must-have requirements:
+- 5+ years of Java experience
+- Strong experience with Spring Boot
+- Experience with relational databases (MySQL or PostgreSQL)
+
+Responsibilities:
+- Design and build Spring Boot microservices
+- Own service reliability, testing, and performance
+- Mentor junior engineers on backend best practices
+
+Nice to have:
+- Experience with Kafka or other event-streaming platforms
+- Experience with Kubernetes-based deployments

@@ -1,0 +1,18 @@
+Ritika Saxena
+Email: ritika.saxena@example.com | Phone: +91-9811100122
+
+Summary
+Data engineer with 3 years of experience building ETL pipelines and Snowflake data models.
+
+Skills
+Python, ETL, Snowflake, dbt, SQL
+
+Experience
+Data Engineer, PipelineWorks Inc (2022 - Present)
+- Built dbt models on Snowflake powering executive reporting dashboards
+- Wrote Python ETL scripts consolidating data from 10+ source systems
+Data Analyst, MetricLab (2021 - 2022)
+- Wrote SQL reports for the marketing analytics team
+
+Education
+B.Tech in Computer Science, Amity University (2021)

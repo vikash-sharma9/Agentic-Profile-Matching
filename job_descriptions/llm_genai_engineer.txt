@@ -1,0 +1,18 @@
+LLM / GenAI Engineer
+
+We are building AI-powered products and need an LLM Engineer to design
+retrieval-augmented generation systems.
+
+Must-have requirements:
+- 2+ years of experience working with LLMs or NLP
+- Experience with LangChain or similar orchestration frameworks
+- Experience with vector databases and embeddings
+
+Responsibilities:
+- Build and optimize RAG pipelines over internal documents
+- Design prompt templates and evaluation harnesses
+- Integrate LLM APIs (OpenAI, Groq, or similar) into production systems
+
+Nice to have:
+- Experience fine-tuning transformer models
+- Background in traditional NLP (spaCy, NER, classification)

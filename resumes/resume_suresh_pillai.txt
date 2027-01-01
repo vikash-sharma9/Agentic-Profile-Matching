@@ -1,0 +1,18 @@
+Suresh Pillai
+Email: suresh.pillai@example.com | Phone: +91-9811100113
+
+Summary
+Principal Java engineer with 10 years of experience building enterprise-grade backend systems.
+
+Skills
+Java, Spring Boot, Hibernate, Kafka, Microservices, MySQL
+
+Experience
+Principal Engineer, Enterprise Systems Ltd (2018 - Present)
+- Designed a Spring Boot microservices architecture handling 100M+ daily events via Kafka
+- Mentored a team of 8 backend engineers across 4 product lines
+Senior Java Developer, CoreBank Technologies (2013 - 2018)
+- Built Hibernate-based transaction processing systems for banking clients
+
+Education
+B.E. in Computer Science, Anna University (2013)

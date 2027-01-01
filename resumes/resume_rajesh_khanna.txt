@@ -1,0 +1,18 @@
+Rajesh Khanna
+Email: rajesh.khanna@example.com | Phone: +91-9811100125
+
+Summary
+.NET developer with 8 years of experience building enterprise C# applications on Azure.
+
+Skills
+C#, .NET Core, Azure, SQL Server, Microservices
+
+Experience
+Senior .NET Developer, TechBridge Enterprises (2019 - Present)
+- Migrated a monolithic .NET Framework app to .NET Core microservices on Azure
+- Designed SQL Server schemas for a multi-tenant SaaS platform
+Software Engineer, Systemix (2015 - 2019)
+- Built ASP.NET MVC applications for insurance clients
+
+Education
+B.Tech in Computer Science, Manipal Institute of Technology (2015)
